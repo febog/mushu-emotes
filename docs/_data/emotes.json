@@ -1246,13 +1246,6 @@
     "type": "7TV"
   },
   {
-    "name": "DIDSOMEONESAYCHICKEN",
-    "id": "01FTAPY35G000C2JH1E2C635C1",
-    "img_url": "https://cdn.7tv.app/emote/01FTAPY35G000C2JH1E2C635C1/1x.webp",
-    "page_url": "https://7tv.app/emotes/01FTAPY35G000C2JH1E2C635C1",
-    "type": "7TV"
-  },
-  {
     "name": "DIDSOMEONESAYMEXICO",
     "id": "01FW6N6WMR0002J70JYJ7NA62V",
     "img_url": "https://cdn.7tv.app/emote/01FW6N6WMR0002J70JYJ7NA62V/1x.webp",
@@ -1596,13 +1589,6 @@
     "type": "7TV"
   },
   {
-    "name": "FireStone",
-    "id": "01M6S5A2XB9GNAXQQ8G74W8WZ3",
-    "img_url": "https://cdn.7tv.app/emote/01M6S5A2XB9GNAXQQ8G74W8WZ3/1x.webp",
-    "page_url": "https://7tv.app/emotes/01M6S5A2XB9GNAXQQ8G74W8WZ3",
-    "type": "7TV"
-  },
-  {
     "name": "FirstTimeBackseating",
     "id": "01HFBJC270000FJQ1V068X29NX",
     "img_url": "https://cdn.7tv.app/emote/01HFBJC270000FJQ1V068X29NX/1x.webp",
@@ -1663,13 +1649,6 @@
     "id": "01FX0EB18G0000X7R07J4Q1JQR",
     "img_url": "https://cdn.7tv.app/emote/01FX0EB18G0000X7R07J4Q1JQR/1x.webp",
     "page_url": "https://7tv.app/emotes/01FX0EB18G0000X7R07J4Q1JQR",
-    "type": "7TV"
-  },
-  {
-    "name": "ForestStone",
-    "id": "01M6S54VX8DEZ1AHYT76KH3ED0",
-    "img_url": "https://cdn.7tv.app/emote/01M6S54VX8DEZ1AHYT76KH3ED0/1x.webp",
-    "page_url": "https://7tv.app/emotes/01M6S54VX8DEZ1AHYT76KH3ED0",
     "type": "7TV"
   },
   {
@@ -2674,83 +2653,6 @@
     "type": "7TV"
   },
   {
-    "name": "link",
-    "id": "01H03737580006Q4YYD6BKQKEA",
-    "img_url": "https://cdn.7tv.app/emote/01H03737580006Q4YYD6BKQKEA/1x.webp",
-    "page_url": "https://7tv.app/emotes/01H03737580006Q4YYD6BKQKEA",
-    "type": "7TV"
-  },
-  {
-    "name": "linkCheer",
-    "id": "01H79GNBP0000466AJ0H5ACZE4",
-    "img_url": "https://cdn.7tv.app/emote/01H79GNBP0000466AJ0H5ACZE4/1x.webp",
-    "page_url": "https://7tv.app/emotes/01H79GNBP0000466AJ0H5ACZE4",
-    "type": "7TV"
-  },
-  {
-    "name": "linkD",
-    "id": "01HZ7D47N0000BMH9V93EWM2QR",
-    "img_url": "https://cdn.7tv.app/emote/01HZ7D47N0000BMH9V93EWM2QR/1x.webp",
-    "page_url": "https://7tv.app/emotes/01HZ7D47N0000BMH9V93EWM2QR",
-    "type": "7TV"
-  },
-  {
-    "name": "linkDance",
-    "id": "01GZ5A7MZR000BSE7VQKAY73XG",
-    "img_url": "https://cdn.7tv.app/emote/01GZ5A7MZR000BSE7VQKAY73XG/1x.webp",
-    "page_url": "https://7tv.app/emotes/01GZ5A7MZR000BSE7VQKAY73XG",
-    "type": "7TV"
-  },
-  {
-    "name": "linkGasp",
-    "id": "01M6P4E7037DAZMN99XV1S75D5",
-    "img_url": "https://cdn.7tv.app/emote/01M6P4E7037DAZMN99XV1S75D5/1x.webp",
-    "page_url": "https://7tv.app/emotes/01M6P4E7037DAZMN99XV1S75D5",
-    "type": "7TV"
-  },
-  {
-    "name": "linkNod",
-    "id": "01J0QTZ2T0000729D1HHCVNED0",
-    "img_url": "https://cdn.7tv.app/emote/01J0QTZ2T0000729D1HHCVNED0/1x.webp",
-    "page_url": "https://7tv.app/emotes/01J0QTZ2T0000729D1HHCVNED0",
-    "type": "7TV"
-  },
-  {
-    "name": "linko7",
-    "id": "01M6P4KAT633R7940J5E5BNJGD",
-    "img_url": "https://cdn.7tv.app/emote/01M6P4KAT633R7940J5E5BNJGD/1x.webp",
-    "page_url": "https://7tv.app/emotes/01M6P4KAT633R7940J5E5BNJGD",
-    "type": "7TV"
-  },
-  {
-    "name": "linkRun",
-    "id": "01GQVTVMGG00082KV4WJT88SWC",
-    "img_url": "https://cdn.7tv.app/emote/01GQVTVMGG00082KV4WJT88SWC/1x.webp",
-    "page_url": "https://7tv.app/emotes/01GQVTVMGG00082KV4WJT88SWC",
-    "type": "7TV"
-  },
-  {
-    "name": "linkShrug",
-    "id": "01JN1A3X5P1YJX1ZGBEZ16JGE7",
-    "img_url": "https://cdn.7tv.app/emote/01JN1A3X5P1YJX1ZGBEZ16JGE7/1x.webp",
-    "page_url": "https://7tv.app/emotes/01JN1A3X5P1YJX1ZGBEZ16JGE7",
-    "type": "7TV"
-  },
-  {
-    "name": "linkStab",
-    "id": "01GM8NF1QR000CXKJXYBH1AHHM",
-    "img_url": "https://cdn.7tv.app/emote/01GM8NF1QR000CXKJXYBH1AHHM/1x.webp",
-    "page_url": "https://7tv.app/emotes/01GM8NF1QR000CXKJXYBH1AHHM",
-    "type": "7TV"
-  },
-  {
-    "name": "LISTEN",
-    "id": "01FC86D1W00004KQ7BS2HS4K6N",
-    "img_url": "https://cdn.7tv.app/emote/01FC86D1W00004KQ7BS2HS4K6N/1x.webp",
-    "page_url": "https://7tv.app/emotes/01FC86D1W00004KQ7BS2HS4K6N",
-    "type": "7TV"
-  },
-  {
     "name": "Listening",
     "id": "01GJDKPQFG0002M82GRXJ3CZ38",
     "img_url": "https://cdn.7tv.app/emote/01GJDKPQFG0002M82GRXJ3CZ38/1x.webp",
@@ -2783,20 +2685,6 @@
     "id": "01F6R085400004V0XPDH28QZ5H",
     "img_url": "https://cdn.7tv.app/emote/01F6R085400004V0XPDH28QZ5H/1x.webp",
     "page_url": "https://7tv.app/emotes/01F6R085400004V0XPDH28QZ5H",
-    "type": "7TV"
-  },
-  {
-    "name": "lonk",
-    "id": "01GQMRZFQG000FHMP2B1ENGAR9",
-    "img_url": "https://cdn.7tv.app/emote/01GQMRZFQG000FHMP2B1ENGAR9/1x.webp",
-    "page_url": "https://7tv.app/emotes/01GQMRZFQG000FHMP2B1ENGAR9",
-    "type": "7TV"
-  },
-  {
-    "name": "lonkWalk",
-    "id": "01GQ1MQY1G000FAWS00KGHCJ1E",
-    "img_url": "https://cdn.7tv.app/emote/01GQ1MQY1G000FAWS00KGHCJ1E/1x.webp",
-    "page_url": "https://7tv.app/emotes/01GQ1MQY1G000FAWS00KGHCJ1E",
     "type": "7TV"
   },
   {
@@ -2930,6 +2818,13 @@
     "id": "01M63XVN402F3AE06HRS071ZF6",
     "img_url": "https://cdn.7tv.app/emote/01M63XVN402F3AE06HRS071ZF6/1x.webp",
     "page_url": "https://7tv.app/emotes/01M63XVN402F3AE06HRS071ZF6",
+    "type": "7TV"
+  },
+  {
+    "name": "MakiStare",
+    "id": "01M7DWSB2NYBK0BA718PPN7RQQ",
+    "img_url": "https://cdn.7tv.app/emote/01M7DWSB2NYBK0BA718PPN7RQQ/1x.webp",
+    "page_url": "https://7tv.app/emotes/01M7DWSB2NYBK0BA718PPN7RQQ",
     "type": "7TV"
   },
   {
@@ -4039,13 +3934,6 @@
     "type": "7TV"
   },
   {
-    "name": "Mweep",
-    "id": "01J6K7DE300000C3K9R5FPTT4Q",
-    "img_url": "https://cdn.7tv.app/emote/01J6K7DE300000C3K9R5FPTT4Q/1x.webp",
-    "page_url": "https://7tv.app/emotes/01J6K7DE300000C3K9R5FPTT4Q",
-    "type": "7TV"
-  },
-  {
     "name": "MYAAA",
     "id": "01FN9R3KX000068STSDCEP6KJN",
     "img_url": "https://cdn.7tv.app/emote/01FN9R3KX000068STSDCEP6KJN/1x.webp",
@@ -4281,13 +4169,6 @@
     "id": "01GJC2DKPR0009ZXXZ54ARDKH1",
     "img_url": "https://cdn.7tv.app/emote/01GJC2DKPR0009ZXXZ54ARDKH1/1x.webp",
     "page_url": "https://7tv.app/emotes/01GJC2DKPR0009ZXXZ54ARDKH1",
-    "type": "7TV"
-  },
-  {
-    "name": "OcarinaTime",
-    "id": "01G9ASFJ7R0008XW35Q1434NSZ",
-    "img_url": "https://cdn.7tv.app/emote/01G9ASFJ7R0008XW35Q1434NSZ/1x.webp",
-    "page_url": "https://7tv.app/emotes/01G9ASFJ7R0008XW35Q1434NSZ",
     "type": "7TV"
   },
   {
@@ -4914,13 +4795,6 @@
     "type": "7TV"
   },
   {
-    "name": "peepoLink",
-    "id": "01FEA76PN8000672RHJK1QDE54",
-    "img_url": "https://cdn.7tv.app/emote/01FEA76PN8000672RHJK1QDE54/1x.webp",
-    "page_url": "https://7tv.app/emotes/01FEA76PN8000672RHJK1QDE54",
-    "type": "7TV"
-  },
-  {
     "name": "peepoMelt",
     "id": "01FSJF66X80001Z3WXBKV36V61",
     "img_url": "https://cdn.7tv.app/emote/01FSJF66X80001Z3WXBKV36V61/1x.webp",
@@ -4932,13 +4806,6 @@
     "id": "01FNEYFN1G000FZADBM40VPG83",
     "img_url": "https://cdn.7tv.app/emote/01FNEYFN1G000FZADBM40VPG83/1x.webp",
     "page_url": "https://7tv.app/emotes/01FNEYFN1G000FZADBM40VPG83",
-    "type": "7TV"
-  },
-  {
-    "name": "peepoOcarina",
-    "id": "01GYKCMZC8000CXNYN34FPE0AC",
-    "img_url": "https://cdn.7tv.app/emote/01GYKCMZC8000CXNYN34FPE0AC/1x.webp",
-    "page_url": "https://7tv.app/emotes/01GYKCMZC8000CXNYN34FPE0AC",
     "type": "7TV"
   },
   {
@@ -5572,13 +5439,6 @@
     "type": "7TV"
   },
   {
-    "name": "pissCheck",
-    "id": "01H99W22XR000EKTW7YX78M6ZR",
-    "img_url": "https://cdn.7tv.app/emote/01H99W22XR000EKTW7YX78M6ZR/1x.webp",
-    "page_url": "https://7tv.app/emotes/01H99W22XR000EKTW7YX78M6ZR",
-    "type": "7TV"
-  },
-  {
     "name": "PLEASE",
     "id": "01GQ0AZ9JR0007AVY5Q06WVNXB",
     "img_url": "https://cdn.7tv.app/emote/01GQ0AZ9JR0007AVY5Q06WVNXB/1x.webp",
@@ -6115,13 +5975,6 @@
     "id": "01GJ249RTG00069SXAA3YGFY32",
     "img_url": "https://cdn.7tv.app/emote/01GJ249RTG00069SXAA3YGFY32/1x.webp",
     "page_url": "https://7tv.app/emotes/01GJ249RTG00069SXAA3YGFY32",
-    "type": "7TV"
-  },
-  {
-    "name": "SCHIZOOT",
-    "id": "01H3B72SJ00007Y62Y79WSV7TM",
-    "img_url": "https://cdn.7tv.app/emote/01H3B72SJ00007Y62Y79WSV7TM/1x.webp",
-    "page_url": "https://7tv.app/emotes/01H3B72SJ00007Y62Y79WSV7TM",
     "type": "7TV"
   },
   {
@@ -6948,13 +6801,6 @@
     "id": "01G5QKF2R0000F7K35RQS22VPD",
     "img_url": "https://cdn.7tv.app/emote/01G5QKF2R0000F7K35RQS22VPD/1x.webp",
     "page_url": "https://7tv.app/emotes/01G5QKF2R0000F7K35RQS22VPD",
-    "type": "7TV"
-  },
-  {
-    "name": "WaterStone",
-    "id": "01M6S50AT20H34JF9PWTA0E2ET",
-    "img_url": "https://cdn.7tv.app/emote/01M6S50AT20H34JF9PWTA0E2ET/1x.webp",
-    "page_url": "https://7tv.app/emotes/01M6S50AT20H34JF9PWTA0E2ET",
     "type": "7TV"
   },
   {
