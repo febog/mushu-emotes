@@ -1960,6 +1960,20 @@
     "type": "7TV"
   },
   {
+    "name": "gta",
+    "id": "01M75NZV55X1J9XH3X6BT19ZAD",
+    "img_url": "https://cdn.7tv.app/emote/01M75NZV55X1J9XH3X6BT19ZAD/1x.webp",
+    "page_url": "https://7tv.app/emotes/01M75NZV55X1J9XH3X6BT19ZAD",
+    "type": "7TV"
+  },
+  {
+    "name": "GTA",
+    "id": "01M7SYZ0ES2P6AP6VC09A4HY0B",
+    "img_url": "https://cdn.7tv.app/emote/01M7SYZ0ES2P6AP6VC09A4HY0B/1x.webp",
+    "page_url": "https://7tv.app/emotes/01M7SYZ0ES2P6AP6VC09A4HY0B",
+    "type": "7TV"
+  },
+  {
     "name": "GuitarTime",
     "id": "01GFB07BJ800071JKRKF80RYBF",
     "img_url": "https://cdn.7tv.app/emote/01GFB07BJ800071JKRKF80RYBF/1x.webp",
@@ -2244,6 +2258,13 @@
     "id": "01G6PQWTG0000AZHM5CT7YKDQE",
     "img_url": "https://cdn.7tv.app/emote/01G6PQWTG0000AZHM5CT7YKDQE/1x.webp",
     "page_url": "https://7tv.app/emotes/01G6PQWTG0000AZHM5CT7YKDQE",
+    "type": "7TV"
+  },
+  {
+    "name": "ILOST",
+    "id": "01FP4FSWAG000FZADBM40VSM7M",
+    "img_url": "https://cdn.7tv.app/emote/01FP4FSWAG000FZADBM40VSM7M/1x.webp",
+    "page_url": "https://7tv.app/emotes/01FP4FSWAG000FZADBM40VSM7M",
     "type": "7TV"
   },
   {
@@ -2749,6 +2770,13 @@
     "img_url": "https://cdn.betterttv.net/emote/61a93608002cdeedc21deb85/1x",
     "page_url": "https://betterttv.com/emotes/61a93608002cdeedc21deb85",
     "type": "BTTV"
+  },
+  {
+    "name": "LuckyFoodWhere",
+    "id": "01M86THBK0YK8PTXNGN429MK3D",
+    "img_url": "https://cdn.7tv.app/emote/01M86THBK0YK8PTXNGN429MK3D/1x.webp",
+    "page_url": "https://7tv.app/emotes/01M86THBK0YK8PTXNGN429MK3D",
+    "type": "7TV"
   },
   {
     "name": "luna",
@@ -3721,6 +3749,13 @@
     "id": "01FW4EB95G0003BP8VG8FC1FG8",
     "img_url": "https://cdn.7tv.app/emote/01FW4EB95G0003BP8VG8FC1FG8/1x.webp",
     "page_url": "https://7tv.app/emotes/01FW4EB95G0003BP8VG8FC1FG8",
+    "type": "7TV"
+  },
+  {
+    "name": "mushuSmack",
+    "id": "01M87ZCWXWH77N073P6PEDKR86",
+    "img_url": "https://cdn.7tv.app/emote/01M87ZCWXWH77N073P6PEDKR86/1x.webp",
+    "page_url": "https://7tv.app/emotes/01M87ZCWXWH77N073P6PEDKR86",
     "type": "7TV"
   },
   {
